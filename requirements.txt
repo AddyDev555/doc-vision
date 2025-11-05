@@ -1,0 +1,6 @@
+flask
+pdf2image
+Pillow
+pytesseract
+google-generativeai
+python-dotenv

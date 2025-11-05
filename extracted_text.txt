@@ -1,0 +1,19 @@
+Privacy concerns in social media analytics
+
+Hacking and Account Takeovers: Unauthorized access to social media accounts,
+leading to misuse or theft of personal information.
+
+Social Media Phishing Scams: Deceptive attempts to acquire sensitive information by
+posing as a trustworthy entity on social media platforms.
+
+Shared Location Data: Concerns arise when social media platforms share users'
+real-time location, risking their privacy and security.
+
+Data Mining Leading to Identity Theft: Extensive data analysis can lead to the
+unauthorized use of personal information for identity theft.
+
+Privacy “Loopholes”: Gaps in privacy policies or settings that allow certain
+information to be accessed or shared without users’ explicit consent.
+
+Data Breach: Unauthorized access, acquisition, or disclosure of sensitive user data,
+often due to security vulnerabilities.
